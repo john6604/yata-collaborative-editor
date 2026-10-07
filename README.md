@@ -25,10 +25,8 @@ The relay server acts purely as a message forwarder that does not process, integ
 
 ## Visual Demo
 
-<p align="center">
-  <video src="https://github.com/user-attachments/assets/de1daf19-ef7f-45d5-a531-a9552510a61b" width="800" autoplay loop muted>
-  </video>
-</p>
+<video src="https://github.com/user-attachments/assets/1926a711-1fd2-4a24-acfa-853e64e198c2" controls loop muted>
+</video>
 
 ---
 
